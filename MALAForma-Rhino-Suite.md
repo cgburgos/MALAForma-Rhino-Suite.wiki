@@ -1,5 +1,3 @@
-# MALAForma Rhino Suite
-
 ![MALAForma Header](https://github.com/cgburgos/MALAForma-Rhino-Suite/blob/main/res/img/PageHeader.png)
 
 <a href="https://twitter.com/_cgburgos
