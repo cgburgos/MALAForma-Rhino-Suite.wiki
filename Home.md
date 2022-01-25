@@ -18,7 +18,7 @@ Download installer: [MALAForma Rhino Suite](https://github.com/cgburgos/MALAForm
 
 ## Command List
 
-1. [SplittingCurve](https://github.com/cgburgos/MALAForma-Rhino-Suite/blob/main/Commands/SplittingCurve.md)
+1. [SplittingCurve](https://github.com/cgburgos/MALAForma-Rhino-Suite/wiki/SplittingCurve)
 
 ---
 
