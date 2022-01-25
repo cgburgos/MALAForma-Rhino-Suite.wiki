@@ -22,7 +22,7 @@ src="https://img.shields.io/badge/github-informational?style=for-the-badge&logoC
 
 ## License
 
-By downloading the application you are accepting [Exploratory Beta test license agreement](./license.md).
+By downloading the application you are accepting [Exploratory Beta test license agreement](https://github.com/cgburgos/MALAForma-Rhino-Suite/wiki/License).
 
 ## Installation
 
