@@ -1,5 +1,3 @@
-# SplittingCurve
-
 ![Status = In Test](https://img.shields.io/badge/Status-Testing-yellow?style=for-the-badge&logoColor=white&logo=Statuspal)
 ![Bugs = Found](https://img.shields.io/badge/Bugs-Found-critical?style=for-the-badge&logoColor=white&logo=OpenBugBounty)
 ![Version = 1.0.0](https://img.shields.io/badge/Version-1.0.0-informational?style=for-the-badge&logoColor=white&logo=Verizon)
