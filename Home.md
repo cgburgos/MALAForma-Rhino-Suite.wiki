@@ -34,16 +34,6 @@ Lorem ipsum yet
 src="https://img.shields.io/badge/Latest release-informational?style=for-the-badge&logoColor=white&logo=github"/>
 </a>
 
-## Suite Wiki
-
-All the information is accessible on this button:
-
-<a href="https://github.com/cgburgos/MALAForma-Rhino-Suite/wiki
-" target="_blank">
-<img
-src="https://img.shields.io/badge/MALAForma Rhino WIKI-informational?style=for-the-badge&logoColor=white&logo=github"/>
-</a>
-
 ## Command List
 
 1. [SplittingCurve](https://github.com/cgburgos/MALAForma-Rhino-Suite/wiki/SplittingCurve)
