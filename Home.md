@@ -46,7 +46,7 @@ src="https://img.shields.io/badge/MALAForma Rhino WIKI-informational?style=for-t
 
 ## Command List
 
-1. [SplittingCurve](./Commands/SplittingCurve.md)
+1. [SplittingCurve](https://github.com/cgburgos/MALAForma-Rhino-Suite/wiki/SplittingCurve)
 
 ## How to report an issue / Bug
 
