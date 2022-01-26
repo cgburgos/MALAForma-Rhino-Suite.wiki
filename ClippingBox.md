@@ -33,7 +33,7 @@
 <!-- VIDEO PENDIENTE -->
 
 <a href="https://www.youtube.com/watch?feature=player_embedded&v=B3U8UYqORvY
-" target="_blank"><img src="./res/timg/clippingbox.png"
+" target="_blank"><img src="./res/timg/ClippingBox.png"
 alt="IMAGE ALT TEXT HERE"  height="500" /></a>
 
 ## Observations
