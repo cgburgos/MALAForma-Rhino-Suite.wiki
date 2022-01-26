@@ -3,7 +3,7 @@
 <a href="https://github.com/cgburgos/MALAForma-Rhino-Suite/wiki/
 " target="_blank">
 <img
-src="https://img.shields.io/badge/Home-green?style=for-the-badge&logoColor=white&logo=github"/>
+src="https://img.shields.io/badge/Home-inactive?style=for-the-badge&logoColor=white&logo=github"/>
 </a>
 
 <a href="https://github.com/cgburgos/MALAForma-Rhino-Suite/releases/latest
