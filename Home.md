@@ -36,7 +36,8 @@ src="https://img.shields.io/badge/Latest release-informational?style=for-the-bad
 
 ## Command List
 
-1. [SplittingCurve](https://github.com/cgburgos/MALAForma-Rhino-Suite/wiki/SplittingCurve)
+1. [SplittingCurve](./SplittingCurve)
+2. [ClippingBox](./ClippingBox)
 
 ## How to report an issue / Bug
 
