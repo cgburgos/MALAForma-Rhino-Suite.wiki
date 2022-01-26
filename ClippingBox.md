@@ -30,9 +30,7 @@
 
 ## Video
 
-<!-- VIDEO PENDIENTE -->
-
-<a href="https://www.youtube.com/watch?feature=player_embedded&v=B3U8UYqORvY
+<a href="https://youtu.be/B8J90o4PShk
 " target="_blank"><img src="./res/timg/ClippingBox.png"
 alt="IMAGE ALT TEXT HERE"  height="500" /></a>
 
