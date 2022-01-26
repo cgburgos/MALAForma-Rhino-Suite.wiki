@@ -1,8 +1,6 @@
 # MALAForma Rhino Suite
 
-Testing for repos
-![TEST IMAGE](./res/img/ML_Roadmap-02.jpg)
-![MALAForma Header](https://github.com/cgburgos/MALAForma-Rhino-Suite/blob/main/res/img/PageHeader.png)
+![MALAForma Header](./res/img/PageHeader.png)
 
 <a href="https://twitter.com/_cgburgos
 " target="_blank">
@@ -19,12 +17,12 @@ src="https://img.shields.io/badge/github-informational?style=for-the-badge&logoC
 
 ## Partners
 
-![PremiumPartner1](https://github.com/cgburgos/MALAForma-Rhino-Suite/blob/main/res/img/PremiumPartner1.png)
-![PremiumPartner2](https://github.com/cgburgos/MALAForma-Rhino-Suite/blob/main/res/img/PremiumPartner2.png)
+![PremiumPartner1](./res/img/PremiumPartner1.png)
+![PremiumPartner2](./res/img/PremiumPartner2.png)
 
 ## License
 
-By downloading the application you are accepting [Exploratory Beta test license agreement](https://github.com/cgburgos/MALAForma-Rhino-Suite/wiki/License).
+By downloading the application you are accepting [Exploratory Beta test license agreement](./License).
 
 ## Installation
 
